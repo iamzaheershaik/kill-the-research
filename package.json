@@ -1,0 +1,45 @@
+{
+  "name": "research-skills",
+  "version": "1.0.0",
+  "description": "Universal research skills installer for agentic coding tools — Claude Code, Antigravity CLI, Codex, Cursor, Windsurf, OpenCode, Hermes, Roo Code, Aider, Amazon Q",
+  "keywords": [
+    "research",
+    "ai-skills",
+    "claude-code",
+    "antigravity-cli",
+    "codex",
+    "cursor",
+    "windsurf",
+    "opencode",
+    "hermes",
+    "roo-code",
+    "aider",
+    "amazon-q",
+    "agent",
+    "skills",
+    "pico",
+    "pubmed",
+    "medical-research"
+  ],
+  "license": "MIT",
+  "author": "Faizan",
+  "bin": {
+    "research-skills": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "adapters/",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
