@@ -40,6 +40,10 @@
   },
   "repository": {
     "type": "git",
-    "url": ""
-  }
+    "url": "git+https://github.com/iamzaheershaik/kill-the-research.git"
+  },
+  "bugs": {
+    "url": "https://github.com/iamzaheershaik/kill-the-research/issues"
+  },
+  "homepage": "https://github.com/iamzaheershaik/kill-the-research#readme"
 }
